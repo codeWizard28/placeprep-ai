@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+:root {
+  /* Brand Colors */
+  --primary: #b8a6ff;
+  --primary-hover: #9d87f5;
+
+  /* Background Colors */
+  --bg-primary: #141318;
+  --bg-secondary: #201f29;
+  --bg-hover: #2a2835;
+
+  /* Text Colors */
+  --text-primary: #f8f7fc;
+  --text-secondary: #a6a3b5;
+  --text-on-primary: #141318;
+
+  /* Border */
+  --border-color: #35333f;
+
+  /* Status Colors */
+  --success: #86efac;
+  --error: #fca5a5;
+  --warning: #fcd34d;
+
+  /* Typography */
+  --font-family: "Inter", sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Animation */
+  --transition: 0.3s ease;
+}
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--text-on-primary);
+}
+
+h1,
+h2,
+h3,
+.navbar-logo {
+  font-family: var(--font-heading);
+}

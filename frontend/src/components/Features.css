@@ -1,0 +1,120 @@
+/* Features Section */
+.features {
+  padding: 100px 7%;
+  background: var(--bg-primary);
+  scroll-margin-top: 80px;
+}
+
+/* Section Header */
+.features-header {
+  max-width: 750px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.features-label {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.features-header h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.3;
+  margin: 15px 0;
+  letter-spacing: -1px;
+}
+
+.features-header p {
+  color: var(--text-secondary);
+  font-size: 17px;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Feature Card */
+.feature-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  transition: var(--transition);
+}
+
+/* Card Hover Effect */
+.feature-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--primary);
+  background: var(--bg-hover);
+}
+
+/* Feature Icon */
+.feature-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg-hover);
+  color: var(--primary);
+  border-radius: var(--radius-md);
+  margin-bottom: 22px;
+  transition: var(--transition);
+}
+
+.feature-card:hover .feature-icon {
+  background: var(--primary);
+  color: var(--text-on-primary);
+}
+
+/* Card Heading */
+.feature-card h3 {
+  color: var(--text-primary);
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Card Description */
+.feature-card p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Tablet Responsive Design */
+@media (max-width: 992px) {
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+  .features {
+    padding: 60px 5%;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .feature-card {
+    padding: 24px;
+  }
+
+  .features-header {
+    margin-bottom: 35px;
+  }
+}
