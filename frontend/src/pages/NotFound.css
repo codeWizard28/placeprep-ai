@@ -1,0 +1,36 @@
+.not-found {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+  gap: 16px;
+}
+
+.not-found h1 {
+  font-size: 100px;
+  color: var(--primary);
+}
+
+.not-found h2 {
+  font-size: 32px;
+}
+
+.not-found p {
+  color: var(--text-secondary);
+}
+
+.back-home {
+  background: var(--primary);
+  color: var(--text-on-primary);
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.back-home:hover {
+  background: var(--primary-hover);
+}
