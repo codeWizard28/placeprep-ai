@@ -1,4 +1,5 @@
 import "./Footer.css";
+import { Link } from "react-router-dom";
 
 function Footer() {
   const footerSections = [
@@ -14,10 +15,10 @@ function Footer() {
     {
       title: "Preparation",
       links: [
-        { name: "Technical Practice", path: "/practice" },
-        { name: "MCQ Tests", path: "/tests" },
-        { name: "AI Mock Interview", path: "/interview" },
-        { name: "Learning Resources", path: "/resources" },
+        { name: "Technical Practice", path: "/practice", comingSoon: true },
+        { name: "MCQ Tests", path: "/tests", comingSoon: true },
+        { name: "AI Mock Interview", path: "/interview", comingSoon: true },
+        { name: "Learning Resources", path: "/resources", comingSoon: true },
       ],
     },
     {
@@ -25,7 +26,7 @@ function Footer() {
       links: [
         { name: "Login", path: "/login" },
         { name: "Register", path: "/register" },
-        { name: "Student Dashboard", path: "/dashboard" },
+        { name: "Student Dashboard", path: "/dashboard", comingSoon: true },
       ],
     },
   ];
@@ -57,7 +58,15 @@ function Footer() {
             <ul>
               {section.links.map((link) => (
                 <li key={link.name}>
-                  <a href={link.path}>{link.name}</a>
+                  {link.comingSoon ? (
+                    <span className="footer-link-disabled">
+                      {link.name} (Coming soon)
+                    </span>
+                  ) : link.path.startsWith("#") ? (
+                    <a href={link.path}>{link.name}</a>
+                  ) : (
+                    <Link to={link.path}>{link.name}</Link>
+                  )}
                 </li>
               ))}
             </ul>

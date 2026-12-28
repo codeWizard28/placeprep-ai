@@ -16,6 +16,7 @@
   font-weight: 800;
   letter-spacing: -1px;
   color: var(--text-primary);
+  white-space: nowrap;
 }
 
 .navbar-logo span {
@@ -54,9 +55,62 @@
   padding: 12px 20px;
   border-radius: var(--radius-md);
   font-weight: 600;
-  transition: background var(--transition);
 }
 
 .navbar-actions a:last-child:hover {
   background: var(--primary-hover);
+}
+
+/* Mobile and Tablet */
+@media (max-width: 900px) {
+  .navbar {
+    height: auto;
+    padding: 12px 5%;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    row-gap: 12px;
+  }
+
+  .navbar-logo {
+    font-size: 22px;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .navbar-actions {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .navbar-actions a:first-child {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    padding: 8px 16px;
+    border-radius: var(--radius-md);
+  }
+
+  .navbar-actions a:last-child {
+    display: none;
+  }
+
+  .navbar-links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border-color);
+    padding-top: 10px;
+  }
+
+  .navbar-links a {
+    font-size: 13px;
+    padding: 6px 0;
+  }
+
+  #features,
+  #resources,
+  #about {
+    scroll-margin-top: 115px;
+  }
 }

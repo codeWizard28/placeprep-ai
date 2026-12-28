@@ -1,5 +1,5 @@
 import { Rocket, ArrowRight, CircleCheck } from "lucide-react";
-
+import { Link } from "react-router-dom";
 import "./CTA.css";
 
 function CTA() {
@@ -29,10 +29,10 @@ function CTA() {
           </p>
 
           <div className="cta-buttons">
-            <a href="/register" className="cta-primary">
+            <Link to="/register" className="cta-primary">
               Start Your Preparation
               <ArrowRight size={20} />
-            </a>
+            </Link>
           </div>
 
           <div className="cta-benefits">

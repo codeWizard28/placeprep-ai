@@ -1,0 +1,22 @@
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.dashboard-content {
+  flex: 1;
+  min-width: 0;
+  padding: 40px;
+}
+
+.dashboard-content h1 {
+  font-size: 30px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.dashboard-content p {
+  font-size: 15px;
+  color: var(--text-secondary);
+}
